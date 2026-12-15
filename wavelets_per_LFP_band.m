@@ -197,7 +197,7 @@ end
 %% Wavelet analysis
 
 % Perform CWT
-[cwt_coeffs, freq] = cwt(interp_signal, fs);
+[cwt_coeffs, freq] = cwt(interp_signal, 'amor', fs);
 power_matrix = abs(cwt_coeffs); % or use .^2 for power
 cwt_power = power_matrix;
 
